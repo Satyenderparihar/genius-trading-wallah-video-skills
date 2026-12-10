@@ -52,9 +52,11 @@ Run `ffprobe` to inspect resolution, fps, duration, orientation, and whether an 
 - **Smooth Transitions**: Normalize clips to identical resolution, 30 fps, `yuv420p`, and 48 kHz audio, then join with `xfade` (`smoothleft`/`fadefast` 0.35s for tutorials, `fade`/`fadeblack` 0.7s for documentaries, `slideleft`/`zoomin` 0.25s for shorts) and `acrossfade`.
 - **Rich Motion-Graphics B-Roll (Python + PIL / Remotion / Hyperframes)**: When B-Roll or motion graphics are requested, generate high-contrast animated visual cards, icons, progress bars, and callout graphics (every 2–3s) using Python + PIL, Remotion, or Hyperframes, and composite them as split-screen, picture-in-picture, or full-screen overlays with subtle `whoosh`/`pop` SFX while preserving the cleaned voice track underneath.
 - **Directorial & Motion Standards (Claude-Video + Remotion + Hyperframes)**:
-  - **3-Act Energy Arc (`claude-video`)**: Structure edits with an Attention Hook (0–20%), Development with a Hero Visual Beat (~65%), and Climax/Resolution (80–100%), alternating fast cuts (1.0–1.6s) with breathing holds.
+  - **Word-Timestamp Sync (`claude-video/watch`)**: Extract audio transcript + timestamps and key frames from raw footage so every 2–3s B-Roll card and caption matches the exact spoken words.
+  - **HTML/SVG/Canvas Composition (`hyperframes`)**: Use clean layered HTML/SVG/PIL compositions with deterministic frame-accurate rendering for animated cards, kinetic typography, and glassmorphism overlays.
+  - **Style Cloning & Sampling (`reverse-any-video` + `style-sampling`)**: When given a reference video/image, extract its pacing, color palette, font hierarchy, and edit rhythm and apply it to the raw footage.
+  - **3-Act Energy Arc**: Structure edits with an Attention Hook (0–20%), Development with a Hero Visual Beat (~65%), and Climax/Resolution (80–100%), alternating fast cuts (1.0–1.6s) with breathing holds.
   - **Spring Physics (`remotion`)**: Use smooth cubic ease-out or spring settle (`0.88 -> 1.0`, no chaotic jitter loops) for all card entrances, zooms, and lower-thirds.
-  - **HTML/SVG/Canvas Composition (`hyperframes`)**: For complex motion graphics, use clean layered HTML/SVG/PIL compositions with deterministic frame-accurate rendering.
 
 ### Step 7: Quality Verification & Delivery
 1. Export final MP4 as H.264 (`libx264`, `-crf 18`, `-pix_fmt yuv420p`, `-movflags +faststart`) + AAC (`192k`, `48000 Hz`).
