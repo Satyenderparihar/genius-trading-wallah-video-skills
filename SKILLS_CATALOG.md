@@ -1,4 +1,4 @@
-# Genius Trading Video Skills — Catalog (10 Skills)
+# Genius Trading Video Skills — Catalog (12 Skills)
 
 | Skill Folder (`skills/...`) | `/` Command | What It Does |
 | :--- | :--- | :--- |
@@ -12,3 +12,5 @@
 | `shadow-puppet-theatre` | `/shadow-puppet-theatre` | Black lace-cut puppets on rods behind a lamp-lit cloth screen, drawn in code in the browser with synthesized sound. |
 | `story-shorts-3d` | `/story-shorts-3d` | RicksClips-Engine — Make finished vertical 9:16 animated story shorts end to end with 3D camera, procedural music/SFX, and captions. |
 | `thumbnail-director` | `/thumbnail-director` | Design and render high-CTR YouTube thumbnails with a programmatic pipeline (Python+PIL or HTML/canvas). |
+| `hindi-historical-documentary-neon4` | `/hindi-historical-documentary-neon4` | End-to-end Indian Historical Documentary Director & Auto-Video Producer with natural Hindi voiceover, 16:9 visuals, motion graphics, and subtle BGM. |
+| `pro-video-editor` | `/pro-video-editor` | End-to-end automated video editor for raw footage with adaptive presets for YouTube tutorials (16:9), documentaries (16:9), and Shorts/Reels (9:16). |
