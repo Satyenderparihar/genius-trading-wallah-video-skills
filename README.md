@@ -1,6 +1,6 @@
 # Genius Trading Video Skills Pack (10 Skills)
 
-Complete AI Video Production, 2D/3D Animation, Documentary & Thumbnail Skills bundle by **Satyanarayan Verma** — works with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex**, and **Antigravity**.
+Complete AI Video Production, 2D/3D Animation, Documentary & Thumbnail Skills bundle by **Genius Trading Wallah (Satyanarayan Verma)** — works with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex**, and **Antigravity**.
 
 ---
 
