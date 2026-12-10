@@ -45,6 +45,7 @@ Run `ffprobe` to inspect resolution, fps, duration, orientation, and whether an 
 
 ### Step 5: Hindi / Hinglish / English Lower-Thirds, Pop-Ups & Captions
 - **CRITICAL**: Never use FFmpeg `drawtext` for Hindi/Devanagari text (it breaks matras and conjuncts). Always generate an `.ass` subtitle file and burn it via FFmpeg's `ass` or `subtitles` filter (libass + HarfBuzz) using `Noto Sans Devanagari` (tutorial/shorts) or `Noto Serif Devanagari` (documentary).
+- **Font Separation Rule (PIL / Motion Graphics)**: Never render English/Latin text with `NotoSansDevanagari` (it produces `□□□` boxes). Always use `DejaVuSans-Bold.ttf` / `Roboto-Bold.ttf` for English/Latin text and `NotoSansDevanagari-VF.ttf` strictly for Devanagari text.
 - Keep vertical Shorts captions inside the safe middle/lower-middle zone (`MarginV=420` on 1080x1920) so YouTube/Instagram UI buttons do not cover text.
 
 ### Step 6: Multi-Clip Transitions & Motion-Graphics B-Roll
