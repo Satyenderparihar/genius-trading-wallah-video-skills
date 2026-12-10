@@ -1,4 +1,4 @@
-# Satyanarayan Video Skills Pack (10 Skills)
+# Genius Trading Video Skills Pack (10 Skills)
 
 Complete AI Video Production, 2D/3D Animation, Documentary & Thumbnail Skills bundle by **Satyanarayan Verma** — works with **AntiGem (Android)**, **Claude Code**, **OpenCode**, **Codex**, and **Antigravity**.
 
@@ -9,8 +9,8 @@ Complete AI Video Production, 2D/3D Animation, Documentary & Thumbnail Skills bu
 1. Open **AntiGem** → **Settings → Skills & Plugins → Skills Tab**.
 2. Tap **Add skills from GitHub**.
 3. Paste:
-   `Satyenderparihar/satyanarayan-video-skills`
-   *(or `https://github.com/Satyenderparihar/satyanarayan-video-skills`)*
+   `Satyenderparihar/genius-trading-video-skills`
+   *(or `https://github.com/Satyenderparihar/genius-trading-video-skills`)*
 4. Tap **Find skills** → tick the skills you want → tap **Install**.
 5. Start a **New Chat (`+`)** and use any skill with `/<skill-name>`!
 

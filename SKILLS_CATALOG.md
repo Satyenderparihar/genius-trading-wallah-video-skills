@@ -1,4 +1,4 @@
-# Satyanarayan Video Skills — Catalog (10 Skills)
+# Genius Trading Video Skills — Catalog (10 Skills)
 
 | Skill Folder (`skills/...`) | `/` Command | What It Does |
 | :--- | :--- | :--- |
