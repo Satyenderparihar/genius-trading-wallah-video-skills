@@ -47,9 +47,9 @@ Run `ffprobe` to inspect resolution, fps, duration, orientation, and whether an 
 - **CRITICAL**: Never use FFmpeg `drawtext` for Hindi/Devanagari text (it breaks matras and conjuncts). Always generate an `.ass` subtitle file and burn it via FFmpeg's `ass` or `subtitles` filter (libass + HarfBuzz) using `Noto Sans Devanagari` (tutorial/shorts) or `Noto Serif Devanagari` (documentary).
 - Keep vertical Shorts captions inside the safe middle/lower-middle zone (`MarginV=420` on 1080x1920) so YouTube/Instagram UI buttons do not cover text.
 
-### Step 6: Multi-Clip Transitions & Optional B-Roll
+### Step 6: Multi-Clip Transitions & Motion-Graphics B-Roll
 - **Smooth Transitions**: Normalize clips to identical resolution, 30 fps, `yuv420p`, and 48 kHz audio, then join with `xfade` (`smoothleft`/`fadefast` 0.35s for tutorials, `fade`/`fadeblack` 0.7s for documentaries, `slideleft`/`zoomin` 0.25s for shorts) and `acrossfade`.
-- **Optional AI B-Roll**: Only generate when requested. For YouTube tutorials, keep AI B-roll as clean, professional motion graphics and pure visuals without real people (and without PCs/laptops when specified). Overlay B-roll onto the video track while preserving original voice audio underneath.
+- **Rich Motion-Graphics B-Roll (Python + PIL / Remotion)**: When B-Roll or motion graphics are requested, generate high-contrast animated visual cards, icons, progress bars, and callout graphics (every 2–3s) using Python + PIL or Remotion, and composite them as split-screen, picture-in-picture, or full-screen overlays with subtle `whoosh`/`pop` SFX while preserving the cleaned voice track underneath.
 
 ### Step 7: Quality Verification & Delivery
 1. Export final MP4 as H.264 (`libx264`, `-crf 18`, `-pix_fmt yuv420p`, `-movflags +faststart`) + AAC (`192k`, `48000 Hz`).
