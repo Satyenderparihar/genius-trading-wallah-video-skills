@@ -57,6 +57,8 @@ Run `ffprobe` to inspect resolution, fps, duration, orientation, and whether an 
   - **Style Cloning & Sampling (`reverse-any-video` + `style-sampling`)**: When given a reference video/image, extract its pacing, color palette, font hierarchy, and edit rhythm and apply it to the raw footage.
   - **3-Act Energy Arc**: Structure edits with an Attention Hook (0–20%), Development with a Hero Visual Beat (~65%), and Climax/Resolution (80–100%), alternating fast cuts (1.0–1.6s) with breathing holds.
   - **Spring Physics (`remotion`)**: Use smooth cubic ease-out or spring settle (`0.88 -> 1.0`, no chaotic jitter loops) for all card entrances, zooms, and lower-thirds.
+  - **Dark-Mode Glassmorphic UI Explainer Preset (`9:16`)**:
+    - **Canvas**: `#06080F` obsidian navy with subtle radial indigo/blue ambient glow; Top 25% for word-by-word kinetic captions (40% -> 100% active highlight + pill badges), Center 60% for frosted glass UI cards (`rgba(255,255,255,0.04)`, `1px` border) with **true frame-by-frame UI micro-interactions** (animated pointer cursor movement, click-ripple + button scale-down, live progress bar fill `0% -> 96%`, and sequential agent spotlight glow), Bottom 15% for subtle watermark.
 
 ### Step 7: Quality Verification & Delivery
 1. Export final MP4 as H.264 (`libx264`, `-crf 18`, `-pix_fmt yuv420p`, `-movflags +faststart`) + AAC (`192k`, `48000 Hz`).
